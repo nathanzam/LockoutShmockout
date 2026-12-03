@@ -1110,7 +1110,15 @@ export class ResultsService {
     { season: 2026, winnerId: 18, winningScore: 204.84, loserId: 4, losingScore: 132.88, weekNumber: 10 },
     { season: 2026, winnerId: 11, winningScore: 157.3, loserId: 2, losingScore: 144.28, weekNumber: 10 },
     { season: 2026, winnerId: 1, winningScore: 158.24, loserId: 17, losingScore: 142.6, weekNumber: 10 },
-    { season: 2026, winnerId: 3, winningScore: 116.42, loserId: 5, losingScore: 99.44, weekNumber: 10 }
+    { season: 2026, winnerId: 3, winningScore: 116.42, loserId: 5, losingScore: 99.44, weekNumber: 10 },
+    { season: 2026, winnerId: 18, winningScore: 166.26, loserId: 17, losingScore: 95.04, weekNumber: 11 },
+    { season: 2026, winnerId: 4, winningScore: 142.24, loserId: 11, losingScore: 123.56, weekNumber: 11 },
+    { season: 2026, winnerId: 3, winningScore: 141.2, loserId: 2, losingScore: 126.46, weekNumber: 11 },
+    { season: 2026, winnerId: 1, winningScore: 161.02, loserId: 5, losingScore: 119.64, weekNumber: 11 },
+    { season: 2026, winnerId: 5, winningScore: 168.22, loserId: 18, losingScore: 151.56, weekNumber: 12 },
+    { season: 2026, winnerId: 17, winningScore: 170.82, loserId: 4, losingScore: 162.32, weekNumber: 12 },
+    { season: 2026, winnerId: 11, winningScore: 140.18, loserId: 3, losingScore: 105.46, weekNumber: 12 },
+    { season: 2026, winnerId: 1, winningScore: 119.8, loserId: 2, losingScore: 69.12, weekNumber: 12 }
   ];
 
     // { season: 2026, winnerId: , winningScore: , loserId: , losingScore: , weekNumber:  },

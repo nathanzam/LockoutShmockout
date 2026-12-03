@@ -2207,7 +2207,23 @@ export class ScoreService {
     { season: 2026, id: 4, score: 132.88, weekNumber: 10 },
     { season: 2026, id: 2, score: 144.28, weekNumber: 10 },
     { season: 2026, id: 17, score: 142.6, weekNumber: 10 },
-    { season: 2026, id: 5, score: 99.44, weekNumber: 10 }
+    { season: 2026, id: 5, score: 99.44, weekNumber: 10 },
+    { season: 2026, id: 18, score: 166.26, weekNumber: 11 },
+    { season: 2026, id: 4, score: 142.24, weekNumber: 11 },
+    { season: 2026, id: 3, score: 141.2, weekNumber: 11 },
+    { season: 2026, id: 1, score: 161.02, weekNumber: 11 },
+    { season: 2026, id: 17, score: 95.04, weekNumber: 11 },
+    { season: 2026, id: 11, score: 123.56, weekNumber: 11 },
+    { season: 2026, id: 2, score: 126.46, weekNumber: 11 },
+    { season: 2026, id: 5, score: 119.64, weekNumber: 11 },
+    { season: 2026, id: 5, score: 168.22, weekNumber: 12 },
+    { season: 2026, id: 17, score: 170.82, weekNumber: 12 },
+    { season: 2026, id: 11, score: 140.18, weekNumber: 12 },
+    { season: 2026, id: 1, score: 119.8, weekNumber: 12 },
+    { season: 2026, id: 18, score: 151.56, weekNumber: 12 },
+    { season: 2026, id: 4, score: 162.32, weekNumber: 12 },
+    { season: 2026, id: 3, score: 105.46, weekNumber: 12 },
+    { season: 2026, id: 2, score: 69.12, weekNumber: 12 }
   ]
 
   getScores(): Score[] {
